@@ -3,6 +3,8 @@ import Item
 import DamageSource
 import Action
 
+TEST_VARIABLE = 3
+
 
 def simulate(starting_item_points, events):
     scenario = Scenario(starting_item_points, events)
